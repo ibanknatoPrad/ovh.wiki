@@ -8,5 +8,5 @@
 
 [28-minutes](https://www.arte.tv/fr/videos/115078-207-A/28-minutes/)
 
-[<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/30ace2ec-d946-4c96-a623-22b903589787" />
+[<img width="920" height="580" alt="image" src="https://github.com/user-attachments/assets/30ace2ec-d946-4c96-a623-22b903589787" />
 ](https://www.arte.tv/fr/videos/115078-207-A/28-minutes/)
