@@ -75,3 +75,19 @@ Disable browser extensions that block JavaScript, WebAssembly, storage, workers,
 .
 
 ````
+
+
+___
+___
+
+
+# How to Install WordPress on an OVH Performance server (Quick Start Tutorial)
+
+
+
+https://www.youtube.com/watch?v=opG-gRaetqI
+
+
+<img width="714" height="405" alt="image" src="https://github.com/user-attachments/assets/8ca46fc3-9a86-4e47-aa65-2ad818898fe0" />
+
+
