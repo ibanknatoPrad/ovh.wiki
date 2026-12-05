@@ -1,5 +1,16 @@
 [wordpress](https://github.com/ibanknatoPrad/ovh/wiki/wp)
 
+fixed
+
+<!-- https://playground.wordpress.net/?site-slug=wjtn-fprn-crrd -->
+
+<img width="947" height="437" alt="image" src="https://github.com/user-attachments/assets/e8aa4aa9-b6b8-4490-85cf-6f391f89eea9" />
+
+with error
+
+<img width="668" height="106" alt="image" src="https://github.com/user-attachments/assets/1f648e55-fbc0-4779-9070-9295a0c04e73" />
+
+
 
 <!--  https://playground.wordpress.net/?site-slug=raqm-hkyh-nxxn -->
 
